@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1><i class="fa-solid fa-laptop-code"></i>Ruchitha Aknur</h1>
+        <button id="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="sidebar-nav">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav id="sidebar-nav" aria-label="Sidebar Navigation" role="navigation">
+            <a href="#education"><i class="fa-solid fa-graduation-cap"></i> Education</a>
+            <a href="#skills"><i class="fa-solid fa-brain"></i> Skills</a>
+            <a href="#projects"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+            <a href="#internships"><i class="fa-solid fa-briefcase"></i> Internships</a>
+            <a href="#volunteer"><i class="fa-solid fa-hands-helping"></i> Volunteer</a>
+            <a href="#certificates"><i class="fa-solid fa-certificate"></i> Certificates</a>
+            <a href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+        </nav>
+    </header>
+
+    <div id="overlay" tabindex="-1"></div>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1><i class="fa-solid fa-user-circle"></i> <span style="font-size:30px;">About Me</span><br></h1>
+            <p>Aspiring Computer Science Engineer driven by curiosity and innovation, passionate about building impactful digital solutions. Skilled in turning ideas into intuitive applications with a blend of creativity, logic, and precision. Eager to grow, learn, and contribute to the evolving world of technology.</p>
+            <div class="buttons">
+                <a href="people prime.pdf" class="download-btn" download><i class="fa-solid fa-download"></i> Download Resume</a>
+                <a href="https://www.linkedin.com/in/ruchitha-aknur-351592324/" target="_blank" rel="noopener noreferrer"
+                    class="linkedin-btn" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://github.com/RuchithaAknur" target="_blank" class="github-btn" aria-label="GitHub Profile" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#contact" class="contact-btn"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="ruchithapic.png" alt="Profile Photo of Ruchitha-aknur" loading="lazy" />
+        </div>
+    </section>
+
+    <!-- The rest of the sections (Education, Skills, Projects, Internships, Volunteer, Certificates, Contact) remain unchanged -->
+
+    <section id="education">
+        <h2><i class="fa-solid fa-graduation-cap"></i>Education</h2>
+        <div class="edu-skill-container">
+            <div class="edu-skill-box" tabindex="0" aria-label="Academic Background">
+                <h3>Education</h3>
+                <ul style="list-style: none; padding: 0; margin: 10px 0; font-size: 16px;">
+                    <li style="padding: 5px 0;">
+                        📌 <strong>BTech-ECE</strong> — CGPA: <strong>7.53</strong> <span style="color: gray;"><br>(Kakatiya institute of technology and science for women,JNTUH)</span>
+                    </li>
+                    <li style="padding: 5px 0;">
+                        📌 <strong>Intermediate-MPC</strong> — Percentage: <strong>92%</strong> <span style="color: gray;"><br>(SR Junior College)</span>
+                    </li>
+                    <li style="padding: 5px 0;">
+                        📌 <strong>Tenth Standard</strong> — CGPA: <strong>8.8</strong> <span style="color: gray;"><br>(TS Model School)</span>
+                    </li>
+                </ul>
+            </div>
+            
+        </div> 
+    </section>
+
+    <section id="skills">
+        <h2><i class="fa-solid fa-brain"></i> Skills</h2>
+        <div class="edu-skill-container">
+            <div class="edu-skill-box" tabindex="0" aria-label="Programming Languages">
+                <h3>Programming</h3>
+                <ul style="list-style: none; padding: 0; font-size: 16px;">
+                    <li style="padding: 5px 0;">
+                        📌 <strong>Frontend</strong>
+                        <ul style="list-style: none; padding-left: 20px; margin: 5px 0;">
+                            <li>— HTML</li>
+                            <li>— CSS</li>
+                            <li>— JavaScript</li>
+                            <li>— React</li>
+                        </ul>
+                    </li>
+                    <li style="padding: 5px 0;">
+                        📌 <strong>Languages</strong>
+                        <ul style="list-style: none; padding-left: 20px; margin: 5px 0;">
+                            <li>— Python</li>
+                            <li>— Django</li>
+                        </ul>
+                    </li>
+                    <li style="padding: 5px 0;">
+                        📌 <strong>Data Base</strong>
+                        <ul style="list-style: none; padding-left: 20px; margin: 5px 0;">
+                            <li>— SQL</li>
+                    
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="edu-skill-box" tabindex="0" aria-label="Development Skills">
+                <h3>Tools & Platforms</h3>
+                <ul style="list-style: none; padding: 0; font-size: 16px;">
+                    <li style="padding: 5px 0;">
+                        📌 <strong>Tools</strong>
+                        <ul style="list-style: none; padding-left: 20px; margin: 5px 0;">
+                            <li>— Git</li>
+                            <li>— PowerBi</li>
+                        </ul>
+                    </li>
+                    <li style="padding: 5px 0;">
+                        📌 <strong>Platforms</strong>
+                        <ul style="list-style: none; padding-left: 20px; margin: 5px 0;">
+                            <li>— Github</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <div class="edu-skill-box" tabindex="0" aria-label="Soft Skills">
+                <h3>Soft Skills</h3>
+                <ul style="list-style: none; padding: 0; font-size: 16px;">
+                    <li style="padding: 5px 0;">📌 <strong>Leadership</strong></li>
+                    <li style="padding: 5px 0;">📌 <strong>Adaptability</strong></li>
+                    <li style="padding: 5px 0;">📌 <strong>Effective Communication</strong></li>
+                    <li style="padding: 5px 0;">📌 <strong>Decision-Making</strong></li>
+                    <li style="padding: 5px 0;">📌 <strong>Time Management</strong></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects, Internships, Volunteer, Certificates, and Contact sections are unchanged -->
+    <!-- Add those sections here as you had them -->
+
+    <section id="projects">
+        <h2><i class="fa-solid fa-diagram-project"></i> Projects</h2>
+        <div class="edu-skill-container">
+            <div class="edu-skill-box" tabindex="0" aria-label="TaskMaster Android App">
+                <h3>College Notice Portal</h3>
+                <p>It is a web-based platform designed to display important college announcements and updates in an organized and accessible manner. It ensures smooth communication between the administration and students by providing real-time notices through an easy-to-use interface.</p>
+                <div style="position: absolute; bottom: 10px; left: 10px; display: flex; gap: 5px;">
+                    <span
+                        style="display: inline-block; background-color: #f0db4f; color: #323330; padding: 6px 12px; border-radius: 20px; font-size: 12px; font-family: sans-serif;">python</span>
+                    <span
+                        style="display: inline-block; background-color: #61dafb; color: #20232a; padding: 6px 12px; border-radius: 20px; font-size: 12px; font-family: sans-serif;">Django</span>
+                </div>
+            </div>
+
+            <div class="edu-skill-box" tabindex="0" aria-label="Portfolio Website">
+                <h3>Portfolio Website</h3>
+                <p>Responsive personal portfolio built with HTML, CSS, and JavaScript showcasing projects and skills.</p>
+                <div style="position: absolute; bottom: 10px; left: 10px; display: flex; gap: 5px;">
+                    <span
+                        style="display: inline-block; background-color: #f0db4f; color: #323330; padding: 6px 12px; border-radius: 20px; font-size: 12px; font-family: sans-serif;">HTML</span>
+                    <span
+                        style="display: inline-block; background-color: #61dafb; color: #20232a; padding: 6px 12px; border-radius: 20px; font-size: 12px; font-family: sans-serif;">CSS</span>
+                
+                </div>
+            </div>
+
+            <div class="edu-skill-box" tabindex="0" aria-label="Emergency Medical Services App">
+                <h3>Grocery Store Application</h3>
+                <p>The Grocery Store Application project helps users browse products, manage carts, and place orders through a simple and organized interface. It streamlines store operations by handling inventory, billing, and customer details efficiently.</p>
+                <div style="position: absolute; bottom: 10px; left: 10px; display: flex; gap: 5px;">
+                    <span
+                        style="display: inline-block; background-color: #f0db4f; color: #323330; padding: 6px 12px; border-radius: 20px; font-size: 12px; font-family: sans-serif;">python</span>
+                    <span
+                        style="display: inline-block; background-color: #61dafb; color: #20232a; padding: 6px 12px; border-radius: 20px; font-size: 12px; font-family: sans-serif;">Web Technologies</span>
+                 
+                </div>
+            </div>
+
+                    
+
+        </div>
+    </section>
+
+    <!-- Internships Section -->
+    <section id="internships">
+        <h2><i class="fa-solid fa-briefcase"></i> Internships</h2>
+        <div class="edu-skill-container">
+
+            <div class="edu-skill-box" tabindex="0" aria-label="SkillForge Python Intern">
+                <h3>Technohacks</h3>
+                <p>Worked as a <strong>Python Intern</strong><br>—A Python internship provides hands-on experience in real-world projects, enhancing your programming skills and practical problem-solving abilities..<br></p>
+                <div style="margin-top: 10px;">
+                    <a href="three.jpg" target="_blank" style="text-decoration: none;">
+                        <button style="background-color: #4CAF50; color: white; border: none; padding: 8px 14px; border-radius: 5px; cursor: pointer;">
+                            <a href="techno hacks.pdf">View Certificate</a>
+                        </button>
+                    </a>
+                    <button style="background-color: #3776AB; color: white; border: none; padding: 8px 14px; border-radius: 5px; cursor: default;">
+                        python
+                    </button>
+                </div>
+            </div>
+
+            <div class="edu-skill-box" tabindex="0" aria-label="Cognifyz Technologies Java Intern">
+                <h3>Bharath Intern</h3>
+                <p>Worked as a <strong>Data Science Intern</strong><br>       —A data science internship provides real-world exposure to data analysis, machine learning, and insights generation using modern data tools.</p>
+                <div style="margin-top: 10px;">
+                    <a href="one.jpg" target="_blank" style="text-decoration: none;">
+                        <button style="background-color: #4CAF50; color: white; border: none; padding: 8px 14px; border-radius: 5px; cursor: pointer;">
+                           <a href="bharath intern.pdf"> View Certificate</a>
+                        </button>
+                    </a>
+                    <button style="background-color: #3776AB; color: white; border: none; padding: 8px 14px; border-radius: 5px; cursor: default;">
+                        DataScience
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="certificates">
+        <h2><i class="fa-solid fa-certificate"></i> Certificates</h2>
+        <div class="edu-skill-container">
+            <div class="edu-skill-box" tabindex="0" aria-label="Data Visualisation By TATA Certificate">
+                <h3>Python for Data science</h3>
+                <p>Python is a powerful and flexible language widely used in data science for data analysis, visualization, and machine learning.</p>
+                <a href="Python For Data Science (1).pdf" target="_blank" style="text-decoration: none;">
+                    <button style="width: 100%; background-color: #4CAF50; color: white; border: none; padding: 10px 0; border-radius: 0 0 5px 5px; cursor: pointer;">
+                        View Certificate
+                    </button>
+                </a>
+            </div>
+            <div class="edu-skill-box" tabindex="0" aria-label="Project Management Certificate">
+                <h3>JavaScript</h3>
+                <p>A JavaScript certificate validates your skills in building dynamic, interactive web applications using core JS concepts and modern web practices.</p>
+                <a href="javascript.pdf" target="_blank" style="text-decoration: none;">
+                    <button style="width: 100%; background-color: #4CAF50; color: white; border: none; padding: 10px 0; border-radius: 0 0 5px 5px; cursor: pointer;">
+                        View Certificate
+                    </button>
+                </a>
+            </div>
+            <div class="edu-skill-box" tabindex="0" aria-label="AWS Certified Solutions Architect Certificate">
+                <h3>web-o-thon</h3>
+                <p>Explored industry-standard cybersecurity tools and practices, emphasizing the importance of CIA triad in system protection</p>
+                <a href="ibm_cybersecurity cert.jpg" target="_blank" style="text-decoration: none;">
+                    <button style="width: 100%; background-color: #4CAF50; color: white; border: none; padding: 10px 0; border-radius: 0 0 5px 5px; cursor: pointer;">
+                        View Certificate
+                    </button>
+                </a>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2><i class="fa-solid fa-envelope"></i> Contact</h2>
+        <form action="akunrruchitha@gmail.com" method="post" enctype="text/plain" novalidate>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="Name" required autocomplete="name" />
+            <label for="email">Email</label>
+            <input type="email" id="email" name="Email" required autocomplete="email" />
+            <label for="message">Message</label>
+            <textarea id="message" name="Message" required></textarea>
+            <button type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        &copy; 2025 Ruchitha-aknur. All rights reserved.
+    </footer>
+
+
+</body>
+</html>
